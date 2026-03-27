@@ -1,0 +1,13 @@
+71919bb (HEAD -> main) HOTFIX: corrige error crítico en login
+f41b74d Crea versión 1.0 de la app
+521b54b (origin/main, origin/HEAD) add deadline
+8c0fb31 Initial commit
+Versión 1.0 de la aplicación.
+Funcionalidad A: en desarrollo
+Funcionalidad B: en desarrollo
+HOTFIX: corrige error crítico en login
+
+Explicación:
+He usado git cherry-pick para aplicar solo el HOTFIX en main sin traer las funcionalidades A y B.
+
+Esto es útil porque permite aplicar correcciones urgentes sin mezclar cambios en desarrollo.

@@ -1,0 +1,14 @@
+Historial completo del repositorio:
+f45320f (HEAD -> develop) HOTFIX: corrige error crítico en login
+df734a4 Añade funcionalidad B en de
+velop
+4b3d633 Añade funcionalidad A en develop
+f41b74d (main) Crea versión 1.0 de la app
+521b54b (origin/main, origin/HEAD) add deadline
+8c0fb31 Initial commit
+
+HOTFIX seleccionado:
+(el hash del commit que dice "HOTFIX: corrige error crítico en login")
+
+Explicación:
+Este commit es importante porque corrige un error crítico y queremos llevarlo a main sin traer todas las funcionalidades en desarrollo.

@@ -1,0 +1,9 @@
+Explicación:
+Se produjo un conflicto porque dos ramas modificaron la misma parte del archivo.
+
+Resolución:
+Abrí app.txt, eliminé los marcadores de conflicto (<<<<<<< ======= >>>>>>>) y dejé una versión correcta.
+
+Luego ejecuté:
+git add app.txt
+git cherry-pick --continue

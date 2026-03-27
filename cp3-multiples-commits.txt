@@ -1,0 +1,16 @@
+265a2bb (HEAD -> test) HOTFIX: corrige error crítico en login
+f80867f Añade funcionalidad B en develop
+71919bb (main) HOTFIX: corrige error crítico en login
+f41b74d Crea versión 1.0 de la app
+521b54b (origin/main, origin/HEAD) add deadline
+8c0fb31 Initial commit
+Versión 1.0 de la aplicación.
+Funcionalidad B: en desarrollo
+HOTFIX: corrige error crítico en login
+
+Explicación:
+Con git cherry-pick he traído commits concretos (funcionalidad B y HOTFIX).
+
+Diferencia:
+- merge: trae toda la rama
+- cherry-pick: trae commits específicos
